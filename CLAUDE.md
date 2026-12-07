@@ -44,7 +44,7 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 9. Faire participer l'ami
 10. Faire vivre le serveur
 
-Étape en cours : 2
+Étape en cours : 4 (génération complète lancée)
 
 ## Outils de construction choisis
 

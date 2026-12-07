@@ -1,0 +1,7 @@
+# Bbox au format Arnis : lat_min,lon_min,lat_max,lon_max
+complet=48.776225,-1.618439,48.864809,-1.511254
+test=48.832241,-1.611843,48.841225,-1.598199
+
+# Tailles (est-ouest x nord-sud)
+complet_km=7.9 x 9.9
+test_km=1.0 x 1.0
