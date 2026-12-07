@@ -17,10 +17,12 @@ $Sortie = Join-Path $Racine "02_ARNIS\$Nom"
 if (Test-Path $Sortie) { throw "$Sortie existe déjà : renomme-le ou sauvegarde-le avant de régénérer." }
 New-Item -ItemType Directory -Force $Sortie | Out-Null
 
-$ArgsArnis = @('--bbox', $Bbox, '--scale', '1', '--mode', 'geo-terrain', '--output-dir', $Sortie)
+$ArgsArnis = @('--scale', '1', '--mode', 'geo-terrain', '--output-dir', $Sortie)
 if ($Zone -eq 'complet') {
-    # On ne génère que l'intérieur du contour des 4 communes (+300 m)
+    # Seulement l'intérieur du contour des 4 communes (+300 m) ; Arnis en déduit la bbox
     $ArgsArnis += @('--polygon-file', (Join-Path $Racine '01_QGIS\ZONE_ETUDE.geojson'))
+} else {
+    $ArgsArnis += @('--bbox', $Bbox)
 }
 if ($Interieurs) { $ArgsArnis += '--interior' }
 

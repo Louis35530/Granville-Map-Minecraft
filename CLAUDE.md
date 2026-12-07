@@ -12,7 +12,7 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 | Élément | Version |
 |---|---|
 | Minecraft Java (tout le monde) | **26.3** |
-| Serveur | Paper 26.3 |
+| Serveur | Paper 26.3, hébergé gratuitement sur **Aternos** (voir HEBERGEMENT.md) |
 | Java (serveur) | Eclipse Temurin 25 |
 | Arnis | v3.5.0 (`outils\arnis.exe`, non versionné) |
 | QGIS | 3.44 LTR |
@@ -44,12 +44,13 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 9. Faire participer l'ami
 10. Faire vivre le serveur
 
-Étape en cours : 4 (génération complète lancée)
+Étape en cours : 6 (mise en ligne sur Aternos par Alan) et 5 (le pote corrige la map)
 
 ## Outils de construction choisis
 
-- **Axiom** (mod Fabric + plugin Paper) : construction à la souris en jeu, surtout pour l'ami.
-- **WorldEdit** (plugin Paper) : grosses opérations par commandes.
+- **WorldEdit** (plugin Aternos) : l'outil principal du pote (fiche dans GUIDE_POTE.md).
+- **Axiom** (mod Fabric + plugin Paper) : plus tard ; multijoueur soumis à autorisation sur le
+  Discord d'Axiom.
 - **WorldPainter** : peinture du terrain (relief, côtes, baie).
 - **Amulet Editor** : édition 3D du monde hors du jeu.
 
@@ -72,6 +73,10 @@ avant d'ouvrir le monde dans WorldPainter ou Amulet.
 ## Dépôt GitHub
 
 https://github.com/Louis35530/Granville-Map-Minecraft — branche `main`.
-L'ami ne fait rien de technique (pas de Claude, pas de git) : il joue et construit
-sur le serveur. Toute la technique est faite par Alan. Garder la section « Pour toi,
-le pote » du README ultra simple (zéro commande).
+## Répartition
+
+- **Le pote fait toute la map** (tous les secteurs de SECTEURS.md), sur le serveur Aternos.
+  Il n'a ni Claude ni git : ses consignes (GUIDE_POTE.md) restent sans aucune commande
+  Windows, seulement le site Aternos et le jeu.
+- **Alan n'a pas le temps** : il ne fait que la technique minimale (Aternos une fois,
+  régénérations de quartier à la demande). Faire le maximum à sa place.

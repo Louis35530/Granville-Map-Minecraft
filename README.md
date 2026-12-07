@@ -5,7 +5,8 @@ Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github
 à partir d'OpenStreetMap et du relief, puis ouverte à tous sur un serveur Paper
 (Java et Bedrock).
 
-> État : **étape 1 terminée** (projet créé). Prochaine étape : 2 — définir la zone des 4 communes.
+> État : **la map des 4 communes est générée** (7,8 × 9,8 km). Prochaine étape : la mettre sur
+> Aternos ([HEBERGEMENT.md](HEBERGEMENT.md)), puis le pote construit ([GUIDE_POTE.md](GUIDE_POTE.md)).
 
 ## Outils et versions
 
@@ -24,8 +25,8 @@ Tout est gratuit, sauf Minecraft Java (une licence par joueur).
 
 | Outil | Sert à | Qui | Où le trouver |
 |---|---|---|---|
-| **Axiom** | construire à la souris dans le jeu (pinceaux, formes, copier-coller) | surtout le pote | Modrinth (mod Fabric) |
-| **WorldEdit** | remplir, copier, remplacer de grandes zones par commandes | Alan | enginehub.org (plugin du serveur) |
+| **WorldEdit** | remplir, copier, remplacer de grandes zones par commandes | le pote | plugin du serveur Aternos |
+| **Axiom** | construire à la souris dans le jeu | le pote, plus tard | Modrinth (mod Fabric) ; en multijoueur, autorisation à demander sur le Discord d'Axiom |
 | **WorldPainter** | peindre le terrain : relief, plages, côtes, baie | Alan | worldpainter.net |
 | **Amulet Editor** | éditeur 3D du monde hors du jeu, pour déplacer ou corriger des morceaux | Alan | amulet-editor.com |
 
@@ -33,34 +34,14 @@ Ces quatre outils sont gratuits. Avant de les installer, vérifier qu'ils sont c
 Minecraft 26.3 ; sinon, attendre leur mise à jour. Les retouches se font sur une copie
 sauvegardée du monde (zip dans `04_SAUVEGARDES` d'abord).
 
-Sur le serveur, Axiom a aussi besoin de son plugin Paper pour qu'on puisse l'utiliser à
-plusieurs (installé à l'étape 6/7).
 
-## Pour toi, le pote : ce que tu as à faire
+## Pour toi, le pote : c'est toi qui construis la map
 
-Tu n'as besoin d'aucun logiciel spécial, ni de Claude, ni de taper des commandes.
-**Alan s'occupe de toute la technique** (génération de la map, serveur).
+👉 **Tout est dans [GUIDE_POTE.md](GUIDE_POTE.md)**, et la liste des quartiers dans
+[SECTEURS.md](SECTEURS.md).
 
-**Maintenant : une seule chose.**
-
-1. Ouvre ton launcher Minecraft.
-2. Installe et lance une fois **Minecraft Java 26.3** (c'est la version de tout le projet).
-
-C'est tout pour le moment.
-
-**Plus tard (quand le serveur sera ouvert, étape 8) :**
-
-1. Lance Minecraft Java 26.3 → **Multijoueur** → **Ajouter un serveur**.
-2. Colle l'adresse qu'Alan te donnera (elle sera aussi écrite ici, rubrique
-   « Se connecter au serveur »).
-3. Rejoins : tu construis directement sur le serveur.
-
-**Pour construire à la souris avec Axiom (quand Alan te le dira) :**
-
-1. Installe l'**application Modrinth** (modrinth.com/app), le seul logiciel à installer.
-2. Dans l'app : **Créer une instance** → Minecraft **26.3** → chargeur **Fabric**.
-3. Dans cette instance, cherche **Axiom** et clique **Installer**.
-4. Lance l'instance, rejoins le serveur, et ouvre les outils d'Axiom (la touche est indiquée dans Options → Commandes, rubrique Axiom).
+En résumé : Minecraft Java 26.3 avec un compte officiel, un compte gratuit sur aternos.org,
+tu démarres le serveur depuis le site et tu construis. Aucune commande Windows, pas de Claude.
 
 <details>
 <summary>Seulement si Alan te le demande : récupérer les fichiers du projet</summary>
@@ -76,8 +57,8 @@ C'est tout pour le moment.
 
 - **Le monde vit uniquement sur le serveur** : on ne s'échange jamais de fichiers de monde.
   GitHub ne sert qu'aux scripts, aux configs et à la documentation.
-- Une branche par tâche, puis une Pull Request. Pas de push direct sur `main`.
-- Prévenir l'autre avant toute régénération Arnis.
+- Le pote construit tous les secteurs ; Alan ne fait que la technique.
+- Prévenir le pote avant toute régénération Arnis d'un quartier (elle efface les retouches).
 
 ## Organisation des dossiers
 
@@ -102,7 +83,7 @@ scripts\arnis\generer.ps1 -Zone complet   # les 4 communes
 
 ## Se connecter au serveur
 
-Disponible à partir de l'étape 8 (adresses Java et Bedrock playit.gg).
+Serveur hébergé sur Aternos (voir [HEBERGEMENT.md](HEBERGEMENT.md)). Adresse : à venir.
 
 ## Les 11 étapes
 
@@ -110,11 +91,11 @@ Disponible à partir de l'étape 8 (adresses Java et Bedrock playit.gg).
 |---|---|---|
 | 0 | Préparer le PC | ✅ |
 | 1 | Créer le projet | ✅ |
-| 2 | Définir la zone des 4 communes | ⏳ |
-| 3 | Générer le test Haute-Ville | |
-| 4 | Générer les 4 communes | |
-| 5 | Vérifier et corriger la map | |
-| 6 | Installer le serveur | |
+| 2 | Définir la zone des 4 communes | ✅ |
+| 3 | Générer le test Haute-Ville | ✅ |
+| 4 | Générer les 4 communes | ✅ |
+| 5 | Vérifier et corriger la map (le pote) | ⏳ |
+| 6 | Installer le serveur (Aternos) | ⏳ |
 | 7 | Protéger la map et créer les rôles | |
 | 8 | Ouvrir le serveur au public | |
 | 9 | Faire participer l'ami | |
