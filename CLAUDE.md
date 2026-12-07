@@ -12,7 +12,7 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 | Élément | Version |
 |---|---|
 | Minecraft Java (tout le monde) | **26.3** |
-| Serveur | Paper 26.3, hébergé gratuitement sur **Aternos** (voir HEBERGEMENT.md) |
+| Serveur | Paper 26.3 sur **Aternos**, **privé entre potes** : liste blanche + mode cracké (TLauncher accepté), pas d'ouverture publique |
 | Java (serveur) | Eclipse Temurin 25 |
 | Arnis | v3.5.0 (`outils\arnis.exe`, non versionné) |
 | QGIS | 3.44 LTR |
@@ -39,8 +39,8 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 4. Générer les 4 communes (génération complète)
 5. Vérifier et corriger la map
 6. Installer le serveur
-7. Protéger la map et créer les rôles
-8. Ouvrir le serveur au public
+7. Protéger la map et créer les rôles (abandonné : serveur privé)
+8. Ouvrir le serveur au public (abandonné : serveur privé)
 9. Faire participer l'ami
 10. Faire vivre le serveur
 

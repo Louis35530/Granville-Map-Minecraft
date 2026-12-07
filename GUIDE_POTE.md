@@ -7,8 +7,7 @@ commandes Windows, pas de fichiers.
 
 ## 1. Ce qu'il te faut (une seule fois)
 
-1. **Minecraft Java 26.3** avec un **compte Minecraft officiel** (pas TLauncher : le serveur
-   refuse les comptes non officiels).
+1. **Minecraft Java 26.3** (le launcher officiel ou TLauncher, les deux marchent).
 2. Un **compte gratuit sur aternos.org** (bouton « S'inscrire »). Envoie ton pseudo Aternos
    et ton pseudo Minecraft à Alan : il te donne l'accès au serveur.
 
@@ -77,6 +76,7 @@ propose la suite. **`//undo` répare presque toutes les erreurs** : n'aie pas pe
 ## 6. Les règles (courtes)
 
 - On construit **uniquement sur le serveur**. Pas de copie solo à fusionner après.
+- Le serveur est privé : ne donne l'adresse à personne d'autre sans en parler à Alan.
 - On ne rase pas un quartier entier sans prévenir Alan.
 - Si quelque chose manque complètement dans un quartier (rue, bâtiment), dis-le à Alan :
   il peut le régénérer depuis OpenStreetMap. **Une régénération efface les retouches faites

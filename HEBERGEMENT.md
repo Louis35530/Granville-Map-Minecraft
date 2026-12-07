@@ -19,7 +19,7 @@ Le fichier à envoyer : `C:\GRANVILLE_MC\04_SAUVEGARDES\GRANVILLE_4C_2026-12-07.
    - Liste blanche (whitelist) : **activée**
    - Protection du spawn : **0**
    - Monstres : désactivés, PvP : désactivé
-   - Mode cracké : **désactivé** (seuls les comptes Minecraft officiels)
+   - Mode cracké : **activé** (pour que TLauncher puisse rejoindre)
 5. **Plugins** → installe **WorldEdit** et **CoreProtect** (pour réparer les dégâts).
 6. **Joueurs** :
    - **Liste blanche** : ton pseudo Minecraft et celui du pote
@@ -33,8 +33,9 @@ Le fichier à envoyer : `C:\GRANVILLE_MC\04_SAUVEGARDES\GRANVILLE_4C_2026-12-07.
 C'est le pote qui démarre le serveur et construit (voir [GUIDE_POTE.md](GUIDE_POTE.md)).
 Ta seule tâche : régénérer un quartier s'il le demande (avec Claude Code, étape 5).
 
-Plus tard (ouverture au public, étapes 7-8) : Aternos peut aussi accueillir des visiteurs,
-avec des protections (WorldGuard, LuckPerms) à installer avant.
+Le serveur reste **privé, entre potes** : pas d'ouverture au public. Ne partage l'adresse
+qu'avec les potes du projet (en mode cracké, quelqu'un qui connaît l'adresse et vos pseudos
+pourrait entrer). Fais une sauvegarde Aternos de temps en temps.
 
 ## Axiom
 

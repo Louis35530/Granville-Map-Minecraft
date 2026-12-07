@@ -2,8 +2,7 @@
 
 Une map **Minecraft Java à taille réelle** (1 bloc = 1 m) de **Granville, Donville-les-Bains,
 Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github.com/louis-e/arnis)
-à partir d'OpenStreetMap et du relief, puis ouverte à tous sur un serveur Paper
-(Java et Bedrock).
+à partir d'OpenStreetMap et du relief, sur un serveur Paper privé, entre potes.
 
 > État : **la map des 4 communes est générée** (7,8 × 9,8 km). Prochaine étape : la mettre sur
 > Aternos ([HEBERGEMENT.md](HEBERGEMENT.md)), puis le pote construit ([GUIDE_POTE.md](GUIDE_POTE.md)).
@@ -12,7 +11,7 @@ Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github
 
 | Outil | Version | Où le trouver |
 |---|---|---|
-| Minecraft Java | **26.3** (tout le monde joue dans cette version) | launcher officiel |
+| Minecraft Java | **26.3** (tout le monde joue dans cette version) | launcher officiel ou TLauncher |
 | Git for Windows | récent | git-scm.com |
 | Java (pour le serveur) | Eclipse Temurin 25 | adoptium.net |
 | QGIS | 3.44 LTR | qgis.org |
@@ -96,8 +95,8 @@ Serveur hébergé sur Aternos (voir [HEBERGEMENT.md](HEBERGEMENT.md)). Adresse :
 | 4 | Générer les 4 communes | ✅ |
 | 5 | Vérifier et corriger la map (le pote) | ⏳ |
 | 6 | Installer le serveur (Aternos) | ⏳ |
-| 7 | Protéger la map et créer les rôles | |
-| 8 | Ouvrir le serveur au public | |
+| 7 | Protéger la map et créer les rôles | abandonné (serveur privé) |
+| 8 | Ouvrir le serveur au public | abandonné (serveur privé) |
 | 9 | Faire participer l'ami | |
 | 10 | Faire vivre le serveur | |
 
