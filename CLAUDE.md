@@ -62,4 +62,6 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 ## Dépôt GitHub
 
 https://github.com/Louis35530/Granville-Map-Minecraft — branche `main`.
-Travail à deux : une branche par tâche + Pull Request (voir README).
+L'ami ne fait rien de technique (pas de Claude, pas de git) : il joue et construit
+sur le serveur. Toute la technique est faite par Alan. Garder la section « Pour toi,
+le pote » du README ultra simple (zéro commande).

@@ -20,20 +20,34 @@ Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github
 
 Tout est gratuit, sauf Minecraft Java (une licence par joueur).
 
-## Rejoindre le projet (pour un ami)
+## Pour toi, le pote : ce que tu as à faire
 
-1. Clone le dépôt dans `C:\GRANVILLE_MC` :
-   ```powershell
-   git clone https://github.com/Louis35530/Granville-Map-Minecraft.git C:\GRANVILLE_MC
-   cd C:\GRANVILLE_MC
-   ```
-2. Installe les outils d'un coup (Git, Java 25, QGIS LTR, Arnis vérifié) :
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File scripts\installer_pc.ps1
-   ```
-3. Lis [CLAUDE.md](CLAUDE.md) : les règles du projet et l'étape en cours.
-4. Si tu as Claude Code : lance `claude` dans `C:\GRANVILLE_MC` et dis-lui
-   « Lis CLAUDE.md et README.md, résume-moi les règles et où on en est ».
+Tu n'as besoin d'aucun logiciel spécial, ni de Claude, ni de taper des commandes.
+**Alan s'occupe de toute la technique** (génération de la map, serveur).
+
+**Maintenant : une seule chose.**
+
+1. Ouvre ton launcher Minecraft.
+2. Installe et lance une fois **Minecraft Java 26.3** (c'est la version de tout le projet).
+
+C'est tout pour le moment.
+
+**Plus tard (quand le serveur sera ouvert, étape 8) :**
+
+1. Lance Minecraft Java 26.3 → **Multijoueur** → **Ajouter un serveur**.
+2. Colle l'adresse qu'Alan te donnera (elle sera aussi écrite ici, rubrique
+   « Se connecter au serveur »).
+3. Rejoins : tu construis directement sur le serveur, rien à télécharger.
+
+<details>
+<summary>Seulement si Alan te le demande : récupérer les fichiers du projet</summary>
+
+1. En haut de cette page, bouton vert **Code** → **Download ZIP**.
+2. Clic droit sur le ZIP téléchargé → **Extraire tout…** → choisis `C:\` et renomme le
+   dossier `GRANVILLE_MC`.
+3. Double-clique sur **`INSTALLER.bat`** dans ce dossier, et clique **Oui** si Windows
+   demande une autorisation. Il installe tout seul Java 25, QGIS et Arnis.
+</details>
 
 ### Règles pour travailler à deux
 
