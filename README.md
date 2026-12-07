@@ -20,6 +20,22 @@ Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github
 
 Tout est gratuit, sauf Minecraft Java (une licence par joueur).
 
+## Outils de construction choisis
+
+| Outil | Sert à | Qui | Où le trouver |
+|---|---|---|---|
+| **Axiom** | construire à la souris dans le jeu (pinceaux, formes, copier-coller) | surtout le pote | Modrinth (mod Fabric) |
+| **WorldEdit** | remplir, copier, remplacer de grandes zones par commandes | Alan | enginehub.org (plugin du serveur) |
+| **WorldPainter** | peindre le terrain : relief, plages, côtes, baie | Alan | worldpainter.net |
+| **Amulet Editor** | éditeur 3D du monde hors du jeu, pour déplacer ou corriger des morceaux | Alan | amulet-editor.com |
+
+Ces quatre outils sont gratuits. Avant de les installer, vérifier qu'ils sont compatibles avec
+Minecraft 26.3 ; sinon, attendre leur mise à jour. Les retouches se font sur une copie
+sauvegardée du monde (zip dans `04_SAUVEGARDES` d'abord).
+
+Sur le serveur, Axiom a aussi besoin de son plugin Paper pour qu'on puisse l'utiliser à
+plusieurs (installé à l'étape 6/7).
+
 ## Pour toi, le pote : ce que tu as à faire
 
 Tu n'as besoin d'aucun logiciel spécial, ni de Claude, ni de taper des commandes.
@@ -37,7 +53,14 @@ C'est tout pour le moment.
 1. Lance Minecraft Java 26.3 → **Multijoueur** → **Ajouter un serveur**.
 2. Colle l'adresse qu'Alan te donnera (elle sera aussi écrite ici, rubrique
    « Se connecter au serveur »).
-3. Rejoins : tu construis directement sur le serveur, rien à télécharger.
+3. Rejoins : tu construis directement sur le serveur.
+
+**Pour construire à la souris avec Axiom (quand Alan te le dira) :**
+
+1. Installe l'**application Modrinth** (modrinth.com/app), le seul logiciel à installer.
+2. Dans l'app : **Créer une instance** → Minecraft **26.3** → chargeur **Fabric**.
+3. Dans cette instance, cherche **Axiom** et clique **Installer**.
+4. Lance l'instance, rejoins le serveur, et ouvre les outils d'Axiom (la touche est indiquée dans Options → Commandes, rubrique Axiom).
 
 <details>
 <summary>Seulement si Alan te le demande : récupérer les fichiers du projet</summary>

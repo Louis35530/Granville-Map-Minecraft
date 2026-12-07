@@ -46,6 +46,16 @@ Utilisateurs débutants : **tout expliquer en français, simplement.**
 
 Étape en cours : 2
 
+## Outils de construction choisis
+
+- **Axiom** (mod Fabric + plugin Paper) : construction à la souris en jeu, surtout pour l'ami.
+- **WorldEdit** (plugin Paper) : grosses opérations par commandes.
+- **WorldPainter** : peinture du terrain (relief, côtes, baie).
+- **Amulet Editor** : édition 3D du monde hors du jeu.
+
+Vérifier la compatibilité avec Minecraft 26.3 avant toute installation. Zip de sauvegarde
+avant d'ouvrir le monde dans WorldPainter ou Amulet.
+
 ## Arborescence
 
 | Dossier | Contenu | Dans Git ? |
