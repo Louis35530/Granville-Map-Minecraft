@@ -4,7 +4,7 @@ Aternos est un hébergeur Minecraft gratuit : le serveur tourne sur Internet, et
 démarre lui-même depuis le site, même quand ton PC est éteint.
 
 Limites d'Aternos : envoi d'un monde de 1 Go maximum, 4 Go de stockage par serveur.
-Notre zip fait 188 Mo, ça passe.
+Notre zip fait 148 Mo, ça passe.
 
 Le fichier à envoyer : `C:\GRANVILLE_MC\04_SAUVEGARDES\GRANVILLE_4C_2026-12-07.zip`
 
@@ -16,6 +16,7 @@ Le fichier à envoyer : `C:\GRANVILLE_MC\04_SAUVEGARDES\GRANVILLE_4C_2026-12-07.
 3. **Mondes** → **Télécharger** (upload) → choisis le zip ci-dessus → active ce monde.
 4. **Options** :
    - Mode de jeu : **Créatif**
+   - Optimiser (page Mondes) : **désactivé** (sinon Aternos efface les zones jamais visitées)
    - Liste blanche (whitelist) : **activée**
    - Protection du spawn : **0**
    - Monstres : désactivés, PvP : désactivé

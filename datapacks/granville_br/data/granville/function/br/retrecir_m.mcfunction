@@ -1,0 +1,1 @@
+$worldborder set $(fin) $(duree)

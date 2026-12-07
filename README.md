@@ -4,7 +4,8 @@ Une map **Minecraft Java à taille réelle** (1 bloc = 1 m) de **Granville, Donv
 Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github.com/louis-e/arnis)
 à partir d'OpenStreetMap et du relief, sur un serveur Paper privé, entre potes.
 
-> État : **la map des 4 communes est générée** (7,8 × 9,8 km). Prochaine étape : la mettre sur
+> État : **map battle royale prête** : 4 communes avec intérieurs des bâtiments, ~14 000 coffres
+> à butin et datapack `granville_br` (voir GUIDE_POTE.md, section 7). Prochaine étape : la mettre sur
 > Aternos ([HEBERGEMENT.md](HEBERGEMENT.md)), puis le pote construit ([GUIDE_POTE.md](GUIDE_POTE.md)).
 
 ## Outils et versions
@@ -69,7 +70,7 @@ tu démarres le serveur depuis le site et tu construis. Aucune commande Windows,
 | `03_SERVEUR` | serveur Paper : configs seulement | partiel |
 | `04_SAUVEGARDES` | zips datés du monde | non |
 | `scripts\` | scripts ré-exécutables (`qgis`, `arnis`, `serveur`) | oui |
-| `datapacks` | datapacks du monde | oui |
+| `datapacks` | datapack `granville_br` : butin des coffres et parties battle royale | oui |
 | `outils` | `arnis.exe` | non (installé par `installer_pc.ps1`) |
 
 ## Régénérer la map

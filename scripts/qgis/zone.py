@@ -72,6 +72,11 @@ def main():
     zone = transform(vers_deg, transform(vers_m, union).buffer(TAMPON_M))
 
     SORTIE.mkdir(exist_ok=True)
+    # Contour exact des 4 communes, sans tampon (pas de bouts des communes voisines)
+    (SORTIE / "ZONE_4C_EXACTE.geojson").write_text(json.dumps({
+        "type": "FeatureCollection",
+        "features": [{"type": "Feature", "properties": {"nom": "4 communes, contour exact"},
+                      "geometry": mapping(union)}]}), encoding="utf-8")
     (SORTIE / "ZONE_ETUDE.geojson").write_text(json.dumps({
         "type": "FeatureCollection",
         "features": [{"type": "Feature",

@@ -2,7 +2,9 @@
 # Usage : powershell -ExecutionPolicy Bypass -File scripts\arnis\generer.ps1 -Zone test|complet
 param(
     [Parameter(Mandatory)][ValidateSet('test','complet')][string]$Zone,
-    [switch]$Interieurs
+    [switch]$Interieurs,
+    [switch]$Lidar,           # relevés laser IGN : hauteurs, toits, jardins, arbres (zones <= 16 km²)
+    [string]$Suffixe = ''     # pour générer une variante sans écraser l'existant
 )
 $ErrorActionPreference = 'Stop'
 $Racine = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
@@ -12,19 +14,20 @@ if (-not (Test-Path $Arnis)) { throw "arnis.exe manquant : lance INSTALLER.bat" 
 if (-not (Test-Path $BboxF)) { throw "BBOX.txt manquant : lance python scripts\qgis\zone.py" }
 
 $Bbox = (Select-String -Path $BboxF -Pattern "^$Zone=(.+)$").Matches[0].Groups[1].Value
-$Nom  = @{ test = 'TEST_HAUTE_VILLE'; complet = 'GRANVILLE_4C' }[$Zone]
+$Nom  = @{ test = 'TEST_HAUTE_VILLE'; complet = 'GRANVILLE_4C' }[$Zone] + $Suffixe
 $Sortie = Join-Path $Racine "02_ARNIS\$Nom"
 if (Test-Path $Sortie) { throw "$Sortie existe déjà : renomme-le ou sauvegarde-le avant de régénérer." }
 New-Item -ItemType Directory -Force $Sortie | Out-Null
 
 $ArgsArnis = @('--scale', '1', '--mode', 'geo-terrain', '--output-dir', $Sortie)
 if ($Zone -eq 'complet') {
-    # Seulement l'intérieur du contour des 4 communes (+300 m) ; Arnis en déduit la bbox
-    $ArgsArnis += @('--polygon-file', (Join-Path $Racine '01_QGIS\ZONE_ETUDE.geojson'))
+    # Seulement l'intérieur du contour exact des 4 communes ; Arnis en déduit la bbox
+    $ArgsArnis += @('--polygon-file', (Join-Path $Racine '01_QGIS\ZONE_4C_EXACTE.geojson'))
 } else {
     $ArgsArnis += @('--bbox', $Bbox)
 }
-if ($Interieurs) { $ArgsArnis += '--interior' }
+if ($Interieurs) { $ArgsArnis += @('--interior', 'true') }
+if ($Lidar)      { $ArgsArnis += @('--lidar', 'true') }
 
 Write-Host "Arnis : zone $Zone ($Bbox) -> $Sortie" -ForegroundColor Cyan
 $Chrono = [Diagnostics.Stopwatch]::StartNew()

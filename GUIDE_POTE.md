@@ -24,18 +24,19 @@ Le serveur est gratuit, il s'éteint tout seul quand personne n'est dessus. Pour
 
 ## 3. Se repérer
 
-Appuie sur **F3** : la ligne « XYZ » donne ta position. Pour te téléporter :
-`/tp @s X 120 Z` (tape `/` dans le jeu, puis la commande, puis Entrée).
+Appuie sur **F3** : la ligne « XYZ » donne ta position. Pour te téléporter au sol :
+`/spreadplayers X Z 0 1 false @s` (remplace X et Z par les nombres du tableau).
 
 | Lieu | X | Z |
 |---|---|---|
-| Église Notre-Dame (Haute-Ville) | 982 | 3122 |
-| Rue du Port (port de Granville) | 1209 | 3095 |
-| Phare de la Pointe du Roc | 397 | 3368 |
-| Casino / plage du Plat Gousset | 1432 | 2840 |
-| Mairie de Donville-les-Bains | 2776 | 2001 |
-| Mairie d'Yquelon | 4364 | 2109 |
-| Église de Saint-Pair-sur-Mer | 3483 | 5448 |
+| Église Notre-Dame (Haute-Ville) | 683 | 2822 |
+| Rue du Port (port de Granville) | 896 | 2814 |
+| Phare de la Pointe du Roc | 97 | 3069 |
+| Casino / plage du Plat Gousset | 1132 | 2540 |
+| Mairie de Donville-les-Bains | 2476 | 1701 |
+| Plage d'Hacqueville | 2225 | 3652 |
+| Mairie d'Yquelon | 4065 | 1809 |
+| Église de Saint-Pair-sur-Mer | 3183 | 5148 |
 
 Le nord est vers les Z négatifs (le haut de la carte), l'est vers les X positifs.
 Coordonnées approximatives : à 20-30 blocs près.
@@ -81,3 +82,24 @@ propose la suite. **`//undo` répare presque toutes les erreurs** : n'aie pas pe
 - Si quelque chose manque complètement dans un quartier (rue, bâtiment), dis-le à Alan :
   il peut le régénérer depuis OpenStreetMap. **Une régénération efface les retouches faites
   dans ce quartier**, donc on la fait avant de le décorer.
+
+## 7. Battle royale
+
+La map contient environ 14 000 coffres à butin dans les maisons (armes, armures,
+nourriture, potions). Ils se remplissent quand on les ouvre.
+
+**Avant chaque partie** : sur aternos.org → **Sauvegardes** → **Créer une sauvegarde**.
+Après la partie, restaure-la : les coffres redeviennent pleins.
+
+Pour lancer (à au moins 2 joueurs), un opérateur tape :
+
+| Partie | Commande | Zone |
+|---|---|---|
+| Petite | `/function granville:br/petite` | Haute-Ville, port, centre (1 200 blocs, 15 min) |
+| Moyenne | `/function granville:br/moyenne` | Granville, Hacqueville, Donville (3 000 blocs, 25 min) |
+| Grande | `/function granville:br/grande` | les 4 communes (9 500 blocs, 45 min) |
+| Arrêter | `/function granville:br/fin` | remet tout le monde en créatif |
+
+Les joueurs sont dispersés dans la zone en mode aventure (on ne peut rien casser),
+la bordure rétrécit au bout de 60 secondes, un mort devient spectateur, le dernier
+en vie gagne.
