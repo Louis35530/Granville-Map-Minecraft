@@ -1,7 +1,7 @@
 ﻿# Étapes 3 et 4 — Génère le monde avec Arnis (ré-exécutable)
 # Usage : powershell -ExecutionPolicy Bypass -File scripts\arnis\generer.ps1 -Zone test|complet
 param(
-    [Parameter(Mandatory)][ValidateSet('test','complet')][string]$Zone,
+    [Parameter(Mandatory)][ValidateSet('test','complet','br')][string]$Zone,
     [switch]$Interieurs,
     [switch]$Lidar,           # relevés laser IGN : hauteurs, toits, jardins, arbres (zones <= 16 km²)
     [string]$Suffixe = ''     # pour générer une variante sans écraser l'existant
@@ -13,14 +13,20 @@ $BboxF  = Join-Path $Racine '01_QGIS\BBOX.txt'
 if (-not (Test-Path $Arnis)) { throw "arnis.exe manquant : lance INSTALLER.bat" }
 if (-not (Test-Path $BboxF)) { throw "BBOX.txt manquant : lance python scripts\qgis\zone.py" }
 
-$Bbox = (Select-String -Path $BboxF -Pattern "^$Zone=(.+)$").Matches[0].Groups[1].Value
-$Nom  = @{ test = 'TEST_HAUTE_VILLE'; complet = 'GRANVILLE_4C' }[$Zone] + $Suffixe
+$Bbox = if ($Zone -eq 'test') { (Select-String -Path $BboxF -Pattern "^test=(.+)$").Matches[0].Groups[1].Value } else { '(contour)' }
+$Nom  = @{ test = 'TEST_HAUTE_VILLE'; complet = 'GRANVILLE_4C'; br = 'GRANVILLE_BR_ARNIS' }[$Zone] + $Suffixe
 $Sortie = Join-Path $Racine "02_ARNIS\$Nom"
 if (Test-Path $Sortie) { throw "$Sortie existe déjà : renomme-le ou sauvegarde-le avant de régénérer." }
 New-Item -ItemType Directory -Force $Sortie | Out-Null
 
 $ArgsArnis = @('--scale', '1', '--mode', 'geo-terrain', '--output-dir', $Sortie)
-if ($Zone -eq 'complet') {
+if ($Zone -eq 'br') {
+    # Battle royale : 4 communes + mer et plages, sol rempli (pas de trous), maximum de détails
+    $ArgsArnis += @('--polygon-file', (Join-Path $Racine '01_QGIS\ZONE_MER.geojson'),
+        '--fillground', '--interior', 'true', '--props', 'all', '--signage', 'full',
+        '--surface-patches', '--road-detail', 'clean', '--traffic-lights', '--pedestrians',
+        '--mob-spawning', 'off', '--spawn-lat', '48.8367', '--spawn-lng', '-1.6050')
+} elseif ($Zone -eq 'complet') {
     # Seulement l'intérieur du contour exact des 4 communes ; Arnis en déduit la bbox
     $ArgsArnis += @('--polygon-file', (Join-Path $Racine '01_QGIS\ZONE_4C_EXACTE.geojson'))
 } else {

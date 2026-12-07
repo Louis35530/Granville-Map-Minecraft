@@ -25,6 +25,8 @@ CENTRE_TEST = (48.836733, -1.605021)
 DEMI_TEST_M = 500  # bbox de test d'environ 1 km de côté
 # Les îles Chausey (commune de Granville, ~15 km au large) sont exclues
 LON_MIN_CONTINENT = -1.70
+MER_OUEST_DEG = 0.025   # ~1,8 km de mer à l'ouest de la Pointe du Roc
+MARGE_DEG = 0.004       # ~300-450 m autour
 warnings.filterwarnings("ignore", category=DeprecationWarning)
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -83,6 +85,26 @@ def main():
                       "properties": {"nom": "Zone d'étude 4 communes",
                                      "tampon_m": TAMPON_M},
                       "geometry": mapping(zone)}]}), encoding="utf-8")
+
+    # Zone battle royale : rectangle autour des 4 communes, étendu vers la mer (ouest),
+    # moins les terres des communes voisines -> on garde la mer, l'estran et les plages.
+    voisins_f = SOURCES / "communes_50.geojson"
+    if not voisins_f.exists():
+        urllib.request.urlretrieve("https://geo.api.gouv.fr/departements/50/communes"
+                                   "?format=geojson&geometry=contour&fields=nom,code", voisins_f)
+    lon0, lat0, lon1, lat1 = union.bounds
+    rect = box(lon0 - MER_OUEST_DEG, lat0 - MARGE_DEG, lon1 + MARGE_DEG, lat1 + MARGE_DEG)
+    voisins = [shape(f["geometry"]) for f in
+               json.loads(voisins_f.read_text(encoding="utf-8"))["features"]
+               if f["properties"]["code"] not in COMMUNES]
+    voisins = unary_union([v for v in voisins if v.intersects(rect)])
+    zone_mer = rect.difference(voisins)
+    if zone_mer.geom_type == "MultiPolygon":  # on garde le morceau principal
+        zone_mer = max(zone_mer.geoms, key=lambda g: g.area)
+    (SORTIE / "ZONE_MER.geojson").write_text(json.dumps({
+        "type": "FeatureCollection",
+        "features": [{"type": "Feature", "properties": {"nom": "4 communes + mer"},
+                      "geometry": mapping(zone_mer)}]}), encoding="utf-8")
 
     b_complet = zone.bounds
     cx, cy = vers_m(CENTRE_TEST[1], CENTRE_TEST[0])
