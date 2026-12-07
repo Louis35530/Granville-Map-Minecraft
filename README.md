@@ -1,0 +1,89 @@
+# Granville Map Minecraft
+
+Une map **Minecraft Java à taille réelle** (1 bloc = 1 m) de **Granville, Donville-les-Bains,
+Yquelon et Saint-Pair-sur-Mer** (Manche), générée avec [Arnis](https://github.com/louis-e/arnis)
+à partir d'OpenStreetMap et du relief, puis ouverte à tous sur un serveur Paper
+(Java et Bedrock).
+
+> État : **étape 1 terminée** (projet créé). Prochaine étape : 2 — définir la zone des 4 communes.
+
+## Outils et versions
+
+| Outil | Version | Où le trouver |
+|---|---|---|
+| Minecraft Java | **26.3** (tout le monde joue dans cette version) | launcher officiel |
+| Git for Windows | récent | git-scm.com |
+| Java (pour le serveur) | Eclipse Temurin 25 | adoptium.net |
+| QGIS | 3.44 LTR | qgis.org |
+| Arnis | v3.5.0 | **uniquement** [GitHub releases](https://github.com/louis-e/arnis/releases) (des copies piégées circulent ailleurs) |
+| Claude Code | — | `irm https://claude.ai/install.ps1 \| iex` |
+
+Tout est gratuit, sauf Minecraft Java (une licence par joueur).
+
+## Rejoindre le projet (pour un ami)
+
+1. Clone le dépôt dans `C:\GRANVILLE_MC` :
+   ```powershell
+   git clone https://github.com/Louis35530/Granville-Map-Minecraft.git C:\GRANVILLE_MC
+   cd C:\GRANVILLE_MC
+   ```
+2. Installe les outils d'un coup (Git, Java 25, QGIS LTR, Arnis vérifié) :
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File scripts\installer_pc.ps1
+   ```
+3. Lis [CLAUDE.md](CLAUDE.md) : les règles du projet et l'étape en cours.
+4. Si tu as Claude Code : lance `claude` dans `C:\GRANVILLE_MC` et dis-lui
+   « Lis CLAUDE.md et README.md, résume-moi les règles et où on en est ».
+
+### Règles pour travailler à deux
+
+- **Le monde vit uniquement sur le serveur** : on ne s'échange jamais de fichiers de monde.
+  GitHub ne sert qu'aux scripts, aux configs et à la documentation.
+- Une branche par tâche, puis une Pull Request. Pas de push direct sur `main`.
+- Prévenir l'autre avant toute régénération Arnis.
+
+## Organisation des dossiers
+
+| Dossier | Contenu | Dans Git ? |
+|---|---|---|
+| `00_SOURCES` | données téléchargées (limites communales BD TOPO…) | non |
+| `01_QGIS` | zone d'étude (`ZONE_ETUDE.geojson`) et `BBOX.txt` | oui |
+| `02_ARNIS` | mondes générés par Arnis | non (trop lourds) |
+| `03_SERVEUR` | serveur Paper : configs seulement | partiel |
+| `04_SAUVEGARDES` | zips datés du monde | non |
+| `scripts\` | scripts ré-exécutables (`qgis`, `arnis`, `serveur`) | oui |
+| `datapacks` | datapacks du monde | oui |
+| `outils` | `arnis.exe` | non (installé par `installer_pc.ps1`) |
+
+## Régénérer la map
+
+Disponible à partir de l'étape 3 :
+```powershell
+scripts\arnis\generer.ps1 -Zone test      # ~1 km² autour de la Haute-Ville
+scripts\arnis\generer.ps1 -Zone complet   # les 4 communes
+```
+
+## Se connecter au serveur
+
+Disponible à partir de l'étape 8 (adresses Java et Bedrock playit.gg).
+
+## Les 11 étapes
+
+| # | Étape | État |
+|---|---|---|
+| 0 | Préparer le PC | ✅ |
+| 1 | Créer le projet | ✅ |
+| 2 | Définir la zone des 4 communes | ⏳ |
+| 3 | Générer le test Haute-Ville | |
+| 4 | Générer les 4 communes | |
+| 5 | Vérifier et corriger la map | |
+| 6 | Installer le serveur | |
+| 7 | Protéger la map et créer les rôles | |
+| 8 | Ouvrir le serveur au public | |
+| 9 | Faire participer l'ami | |
+| 10 | Faire vivre le serveur | |
+
+## Crédits
+
+Données cartographiques © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright).
+Génération : [Arnis](https://github.com/louis-e/arnis).

@@ -1,0 +1,44 @@
+# --- Données lourdes / générées (jamais dans Git) ---
+00_SOURCES/
+02_ARNIS/
+04_SAUVEGARDES/
+outils/
+
+# --- Serveur : on garde les configs, pas les mondes ni les .jar ---
+03_SERVEUR/**/*.jar
+03_SERVEUR/world*/
+03_SERVEUR/GRANVILLE*/
+03_SERVEUR/**/region/
+03_SERVEUR/**/playerdata/
+03_SERVEUR/**/level.dat*
+03_SERVEUR/libraries/
+03_SERVEUR/versions/
+03_SERVEUR/cache/
+03_SERVEUR/plugins/.paper-remapped/
+03_SERVEUR/plugins/*/database*
+03_SERVEUR/plugins/*/*.db
+03_SERVEUR/usercache.json
+03_SERVEUR/banned-*.json
+03_SERVEUR/ops.json
+03_SERVEUR/whitelist.json
+
+# --- Logs, caches, temporaires ---
+logs/
+*.log
+*.log.gz
+crash-reports/
+__pycache__/
+*.pyc
+*.tmp
+*.bak
+*.zip
+
+# --- QGIS : fichiers temporaires ---
+*.qgs~
+*.qgz~
+*.gpkg-shm
+*.gpkg-wal
+
+# --- Windows ---
+Thumbs.db
+desktop.ini
