@@ -5,2916 +5,622 @@
    "rolls": 1,
    "entries": [
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 12,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/glock",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_18",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_18",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Bullets"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 17b, \"bullets\": 0b, \"reload_time\": 2.7d, \"id\": 18b, \"shooting_delay\": 6b,\"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/glock_sc\",\"normal_model\":\"minecraft:guns/glock\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"glock\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/bullets",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_0",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":0b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "GLOCK",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 10,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/revolver",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_0",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_0",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Bullets"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"capacity\":6b, \"bullets\":0b, \"reload_time\":3b, \"id\":0b,\"debuff\":-0.5f,\"shooting_delay\": 13b,\"scoped_model\":\"minecraft:guns/revolver_sc\",\"normal_model\":\"minecraft:guns/revolver\"}}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"revolver\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/bullets",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_0",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":0b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "REVOLVER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 8,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/machine_pistol",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_60",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_60",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 2.3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Light Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 32b, \"bullets\": 0b, \"reload_time\": 2.3d, \"id\": 60b, \"shooting_delay\": 2b, \"debuff\": -0.3d,\"scoped_model\":\"minecraft:guns/machine_pistol_sc\",\"normal_model\":\"minecraft:guns/machine_pistol\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"machine_pistol\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/light_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_9",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":7b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "MACHINE PISTOL",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 8,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/pump_shotgun",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_7",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_7",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 1.5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 3b, \"bullets\": 0b, \"reload_time\": 1.5d, \"id\": 7b, \"shooting_delay\": 30b,\"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/pump_shotgun_sc\",\"normal_model\":\"minecraft:guns/pump_shotgun\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"pump_shotgun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "PUMP SHOTGUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 8,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/breakaction",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_57",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_57",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 2.85s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 2b, \"shooting_delay\": 10b, \"bullets\": 0b, \"reload_time\": 2.85d, \"id\": 57b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/breakaction_sc\",\"normal_model\":\"minecraft:guns/breakaction\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"sawed_off_shotgun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "SAWED OFF SHOTGUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 6,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/44_magnum",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_17",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_17",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Bullets"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 6b, \"bullets\": 0b, \"reload_time\": 2.7d, \"id\": 17b, \"shooting_delay\": 12b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/44_magnum_sc\",\"normal_model\":\"minecraft:guns/44_magnum\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"44_magnum\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/bullets",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_0",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":0b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": ".44 MAGNUM",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 6,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/dualies",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_15",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_15",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 4s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Bullets"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 18b,\"shooting_delay\": 6b,\"bullets\": 0b, \"reload_time\": 4b, \"id\": 15b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/dualies_sc\",\"normal_model\":\"minecraft:guns/dualies\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"dualies\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/bullets",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_0",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":0b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "DUALIES",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 6,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/musket",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_2",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_2",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Musket Balls"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 1b, \"bullets\": 0b, \"reload_time\": 3b, \"id\": 2b, \"debuff\": -0.8d,\"shooting_delay\": 25b,\"scoped_model\":\"minecraft:guns/musket_sc\",\"normal_model\":\"minecraft:guns/musket\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"musket\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/musket_ball",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_3",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":3b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 20
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "MUSKET",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 6,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/hunting_rifle/hunting_rifle",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_21",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_21",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Heavy Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"capacity\":1b, \"shooting_delay\": 1b,\"bullets\":0b, \"reload_time\":3b, \"id\":21b,\"debuff\":-200,\"sniper\":1b,\"scoped_model\":\"minecraft:guns/hunting_rifle_sc\",\"normal_model\":\"minecraft:guns/hunting_rifle\"}}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"hunting_rifle\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/sniper_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_11",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":11b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 6,
-          "max": 16
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "HUNTING RIFLE",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 6,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/tommy_gun",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_6",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_6",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 2.5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 50b, \"bullets\": 0b, \"shooting_delay\": 1b, \"reload_time\": 2.5d, \"id\": 6b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/tommy_gun_sc\",\"normal_model\":\"minecraft:guns/tommy_gun\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"tommy_gun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "TOMMY GUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 5,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/ak_47",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_23",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_23",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 25b, \"bullets\": 0b, \"reload_time\": 5b, \"shooting_delay\": 5b,\"id\": 23b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/ak_47_sc\",\"normal_model\":\"minecraft:guns/ak_47\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"ak_47\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "AK 47",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 5,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/ar_15",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_16",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_16",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 30b,\"shooting_delay\": 4b, \"bullets\": 0b, \"reload_time\": 5b, \"id\": 16b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/ar_15_sc\",\"normal_model\":\"minecraft:guns/ar_15\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"ar_15\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "AR 15",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 5,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/m1garand",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_10",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_10",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 1.5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 8b, \"shooting_delay\": 12b,\"bullets\": 0b, \"reload_time\": 1.5d, \"id\": 10b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/m1garand_sc\",\"normal_model\":\"minecraft:guns/m1garand\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"m1_garand\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "M1 GARAND",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 5,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/p90",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_8",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_8",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Light Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 50b, \"bullets\": 0b, \"reload_time\": 3b, \"id\": 8b, \"debuff\": -0.5d,\"shooting_delay\": 2b,\"scoped_model\":\"minecraft:guns/p90_sc\",\"normal_model\":\"minecraft:guns/p90\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"p90\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/light_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_9",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":7b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "P90",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 4,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/m4a4",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_20",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_20",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 4s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Light Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 30b, \"bullets\": 0b, \"shooting_delay\": 3b, \"reload_time\": 4b, \"id\": 20b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/m4a4_sc\",\"normal_model\":\"minecraft:guns/m4a4\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"tactical_ar\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/light_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_9",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":7b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "TACTICAL AR",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 4,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/aug",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_53",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_53",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 2s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 30b, \"bullets\": 0b, \"reload_time\": 2.2d,\"shooting_delay\": 12b, \"id\": 53b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/aug_sc\",\"normal_model\":\"minecraft:guns/aug\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"steyr_aug\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "STEYR AUG",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 4,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/scoped_revolver",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_35",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_35",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 6b, \"bullets\": 0b, \"reload_time\": 5b, \"id\": 51b, \"debuff\": -1.5d,\"sniper\":1b,\"shooting_delay\": 12b,\"scoped_model\":\"minecraft:guns/scoped_revolver_sc\",\"normal_model\":\"minecraft:guns/scoped_revolver\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"scoped_revolver\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "SCOPED REVOLVER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 4,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/combatshotgun",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_58",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_58",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5.8s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 8b, \"shooting_delay\": 11b, \"bullets\": 0b, \"reload_time\": 5.8d, \"id\": 58b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/combatshotgun_sc\",\"normal_model\":\"minecraft:guns/combatshotgun\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"combat_shotgun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "COMBAT SHOTGUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 4,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/tacshotgun",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_50",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_50",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 8b, \"shooting_delay\": 13b, \"bullets\": 0b, \"reload_time\": 5b, \"id\": 50b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/tacshotgun_sc\",\"normal_model\":\"minecraft:guns/tacshotgun\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"tactical_shotgun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "TACTICAL SHOTGUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 4,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/ranger_shotgun",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_55",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_55",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 1.3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 1b, \"bullets\": 0b, \"reload_time\": 1.3d, \"id\": 55b, \"debuff\": -0.5d,\"shooting_delay\": 20b,\"scoped_model\":\"minecraft:guns/ranger_shotgun_sc\",\"normal_model\":\"minecraft:guns/ranger_shotgun\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"ranger_shotgun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "RANGER SHOTGUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 3,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/deagle",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_26",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_26",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses .50 Cal Ammo"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 7b, \"shooting_delay\": 25b, \"bullets\": 0b, \"reload_time\": 5b, \"id\": 26b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/deagle_sc\",\"normal_model\":\"minecraft:guns/deagle\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"deagle\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/50_cal_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_26",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":26b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 6,
-          "max": 16
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "DEAGLE",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 3,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/judgerevolver",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_59",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_59",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3.7s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 8b, \"bullets\": 0b, \"reload_time\": 3.7d, \"shooting_delay\": 15b,\"id\": 59b, \"debuff\": -0.3d,\"scoped_model\":\"minecraft:guns/judgerevolver_sc\",\"normal_model\":\"minecraft:guns/judgerevolver\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"judge_revolver\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "JUDGE REVOLVER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 3,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/longarmtac",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_47",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_47",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5.7s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Shells"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 8b, \"shooting_delay\": 15b, \"bullets\": 0b, \"reload_time\": 5.7d, \"id\": 47b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/longarmtac_sc\",\"normal_model\":\"minecraft:guns/longarmtac\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"longarm_enforcer\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_2",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 8,
-          "max": 24
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "LONGARM ENFORCER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 3,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/flare_gun",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_9",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_9",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Flares"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 6b, \"shooting_delay\": 40b,\"bullets\": 0b, \"reload_time\": 5b, \"id\": 9b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/flare_gun_sc\",\"normal_model\":\"minecraft:guns/flare_gun\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"flare_gun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/flare",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_8",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":9b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 4,
-          "max": 12
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "FLARE GUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 2,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/lmg",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_24",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_24",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 7s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 100b,\"shooting_delay\": 1b, \"bullets\": 0b, \"reload_time\": 7b, \"id\": 24b, \"debuff\": -0.8d,\"scoped_model\":\"minecraft:guns/lmg_sc\",\"normal_model\":\"minecraft:guns/lmg\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"light_machine_gun\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "LIGHT MACHINE GUN",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 2,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/autosniper",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_30",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_30",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 3.8s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 16b, \"bullets\": 0b, \"shooting_delay\": 5b,\"reload_time\": 3.8d, \"id\": 46b, \"debuff\": -200d, \"sniper\": 1b,\"scoped_model\":\"minecraft:guns/autosniper_sc\",\"normal_model\":\"minecraft:guns/autosniper\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"auto_sniper\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "AUTO SNIPER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 2,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/awp/awp",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_11",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_11",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5.5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Heavy Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"capacity\":1b, \"shooting_delay\": 1b, \"bullets\":0b, \"reload_time\":5.5d, \"id\":11b,\"debuff\":-200,\"sniper\":1b,\"scoped_model\":\"minecraft:guns/awp/awp_sc\",\"normal_model\":\"minecraft:guns/awp/awp\"}}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"awp\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/sniper_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_11",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":11b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 6,
-          "max": 16
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "AWP",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 2,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/ssg08/ssg08",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_22",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_22",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 6s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Heavy Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"capacity\":1b, \"bullets\":0b, \"reload_time\":6b, \"id\":22b,\"debuff\":-200,\"sniper\":1b,\"shooting_delay\": 1b,\"scoped_model\":\"minecraft:guns/ssg08/ssg08_sc\",\"normal_model\":\"minecraft:guns/ssg08/ssg08\"}}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"sgg08\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/sniper_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_11",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":11b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 6,
-          "max": 16
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "SGG08",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 2,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/poweruprifle",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_61",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_61",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Cooldown Time: 3s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Medium Rounds"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 12b, \"shooting_delay\": 6b, \"bullets\": 0b, \"reload_time\": 3.08d, \"id\": 61b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/poweruprifle_sc\",\"normal_model\":\"minecraft:guns/poweruprifle\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"ramp_up_rifle\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/medium_ammo",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_6",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 16,
-          "max": 48
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "RAMP UP RIFLE",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 1,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/m32",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_28",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_28",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 2.7s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Rocket Laucher Ammo"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 6b, \"bullets\": 0b, \"reload_time\": 2.7d, \"shooting_delay\": 20b,\"id\": 44b, \"debuff\": -0.5d,\"scoped_model\":\"minecraft:guns/m32_sc\",\"normal_model\":\"minecraft:guns/m32\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"grenade_launcher\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/rockets",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_19",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":19b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 2,
-          "max": 6
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "GRENADE LAUNCHER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     },
     {
-     "type": "minecraft:group",
+     "type": "minecraft:item",
+     "name": "minecraft:paper",
      "weight": 1,
-     "children": [
+     "functions": [
       {
-       "type": "minecraft:item",
-       "name": "minecraft:carrot_on_a_stick",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:guns/rpg",
-          "minecraft:attack_animation": {
-           "type": "none"
-          },
-          "minecraft:interact_animation": {
-           "type": "none"
-          },
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.gun_19",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:enchantments": {
-           "thepa:left_click_detect": 1
-          },
-          "minecraft:tooltip_display": {
-           "hide_tooltip": false,
-           "hidden_components": [
-            "enchantments",
-            "attribute_modifiers"
-           ]
-          },
-          "minecraft:enchantment_glint_override": false,
-          "minecraft:piercing_weapon": {},
-          "minecraft:custom_name": {
-           "translate": "thepa.item.name.gun_19",
-           "color": "yellow",
-           "italic": false
-          },
-          "minecraft:lore": [
-           {
-            "translate": "thepa.item.desc.line1",
-            "color": "gray",
-            "italic": false
-           },
-           {
-            "text": "Reload Time: 5s",
-            "color": "blue",
-            "italic": false
-           },
-           {
-            "text": "Uses Rockets"
-           }
-          ]
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\": {\"capacity\": 1b, \"bullets\": 0b, \"reload_time\": 5b, \"id\": 19b, \"debuff\": -0.8d,\"shooting_delay\": 1b,\"scoped_model\":\"minecraft:guns/rpg_sc\",\"normal_model\":\"minecraft:guns/rpg\"}, \"HideFlags\": 32}"
-        }
-       ]
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"rocket_launcher\"}"
       },
       {
-       "type": "minecraft:item",
-       "name": "minecraft:clock",
-       "functions": [
-        {
-         "function": "minecraft:set_components",
-         "components": {
-          "minecraft:item_model": "minecraft:ammo/rockets",
-          "minecraft:item_name": {
-           "translate": "thepa.item.name.bullet_19",
-           "color": "white",
-           "italic": false
-          }
-         }
-        },
-        {
-         "function": "minecraft:set_custom_data",
-         "tag": "{\"gz_data\":{\"bullet_type\":19b}}"
-        },
-        {
-         "function": "minecraft:set_count",
-         "count": {
-          "type": "minecraft:uniform",
-          "min": 2,
-          "max": 6
-         }
-        }
-       ]
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "ROCKET LAUNCHER",
+        "color": "gold",
+        "italic": false
+       }
       }
      ]
     }
@@ -2929,270 +635,180 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 14,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/bullets",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_0",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":0b}}"
+       "tag": "{granville_arme:\"bullets\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 8,
-        "max": 24
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "BULLETS",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 10,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/light_ammo",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_9",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":7b}}"
+       "tag": "{granville_arme:\"light_round\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 8,
-        "max": 24
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "LIGHT ROUND",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 14,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/medium_ammo",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_6",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":6b}}"
+       "tag": "{granville_arme:\"medium_round\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 8,
-        "max": 24
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "MEDIUM ROUND",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 12,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/shotgun_shells",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_2",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":2b}}"
+       "tag": "{granville_arme:\"shells\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 4,
-        "max": 12
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "SHELLS",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 6,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/sniper_ammo",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_11",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":11b}}"
+       "tag": "{granville_arme:\"heavy_rounds\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 3,
-        "max": 8
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "HEAVY ROUNDS",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 4,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/50_cal_ammo",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_26",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":26b}}"
+       "tag": "{granville_arme:\"50_cal_ammo\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 3,
-        "max": 8
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "MUNITIONS .50",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 5,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/musket_ball",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_3",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":3b}}"
+       "tag": "{granville_arme:\"musket_ball\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 4,
-        "max": 10
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "MUSKET BALL",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 3,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/flare",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_8",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":9b}}"
+       "tag": "{granville_arme:\"flares\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 2,
-        "max": 6
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "FLARES",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:clock",
+     "name": "minecraft:paper",
      "weight": 1,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:item_model": "minecraft:ammo/rockets",
-        "minecraft:item_name": {
-         "translate": "thepa.item.name.bullet_19",
-         "color": "white",
-         "italic": false
-        }
-       }
-      },
-      {
        "function": "minecraft:set_custom_data",
-       "tag": "{\"gz_data\":{\"bullet_type\":19b}}"
+       "tag": "{granville_arme:\"rockets\"}"
       },
       {
-       "function": "minecraft:set_count",
-       "count": {
-        "type": "minecraft:uniform",
-        "min": 1,
-        "max": 3
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "ROCKETS",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
@@ -3204,160 +820,80 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "lingering_potion",
+     "name": "minecraft:paper",
      "weight": 4,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:max_stack_size": 64,
-        "minecraft:potion_contents": {
-         "potion": "minecraft:infested",
-         "custom_color": 197379,
-         "custom_effects": [
-          {
-           "id": "minecraft:infested",
-           "amplifier": 0,
-           "duration": 0,
-           "show_particles": 0,
-           "show_icon": 0,
-           "ambient": 0
-          }
-         ]
-        },
-        "minecraft:custom_name": {
-         "color": "yellow",
-         "italic": false,
-         "text": "Frag Grenade"
-        },
-        "minecraft:item_model": "minecraft:misc/frag",
-        "minecraft:tooltip_display": {
-         "hide_tooltip": false,
-         "hidden_components": [
-          "potion_contents",
-          "potion_duration_scale"
-         ]
-        }
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"frag_grenade\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "FRAG GRENADE",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:lingering_potion",
+     "name": "minecraft:paper",
      "weight": 3,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:max_stack_size": 64,
-        "minecraft:potion_contents": {
-         "potion": "minecraft:weaving",
-         "custom_color": 197379,
-         "custom_effects": [
-          {
-           "id": "minecraft:weaving",
-           "amplifier": 0,
-           "duration": 0,
-           "show_particles": 0,
-           "show_icon": 0,
-           "ambient": 0
-          }
-         ]
-        },
-        "minecraft:tooltip_display": {
-         "hide_tooltip": false,
-         "hidden_components": [
-          "potion_contents",
-          "potion_duration_scale"
-         ]
-        },
-        "minecraft:custom_name": {
-         "color": "yellow",
-         "italic": false,
-         "text": "Smoke Grenade"
-        },
-        "minecraft:item_model": "minecraft:misc/smoke"
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"smoke_grenade\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "SMOKE GRENADE",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:lingering_potion",
+     "name": "minecraft:paper",
      "weight": 3,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:max_stack_size": 64,
-        "minecraft:potion_contents": {
-         "potion": "minecraft:luck",
-         "custom_color": 16777215,
-         "custom_effects": [
-          {
-           "id": "minecraft:luck",
-           "amplifier": 0,
-           "duration": 1,
-           "show_particles": 0,
-           "show_icon": 0,
-           "ambient": 0
-          }
-         ]
-        },
-        "minecraft:tooltip_display": {
-         "hide_tooltip": false,
-         "hidden_components": [
-          "potion_contents",
-          "potion_duration_scale"
-         ]
-        },
-        "minecraft:custom_name": {
-         "color": "yellow",
-         "italic": false,
-         "text": "Flashbang"
-        },
-        "minecraft:item_model": "minecraft:misc/flashbang"
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"flashbang\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "FLASHBANG",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:lingering_potion",
+     "name": "minecraft:paper",
      "weight": 3,
      "functions": [
       {
-       "function": "minecraft:set_components",
-       "components": {
-        "minecraft:max_stack_size": 64,
-        "minecraft:potion_contents": {
-         "potion": "minecraft:oozing",
-         "custom_color": 197379,
-         "custom_effects": [
-          {
-           "id": "minecraft:oozing",
-           "amplifier": 0,
-           "duration": 0,
-           "show_particles": 0,
-           "show_icon": 0,
-           "ambient": 0
-          }
-         ]
-        },
-        "minecraft:tooltip_display": {
-         "hide_tooltip": false,
-         "hidden_components": [
-          "potion_contents",
-          "potion_duration_scale"
-         ]
-        },
-        "minecraft:custom_name": {
-         "color": "yellow",
-         "italic": false,
-         "text": "Molotov"
-        },
-        "minecraft:item_model": "minecraft:misc/molotov"
+       "function": "minecraft:set_custom_data",
+       "tag": "{granville_arme:\"molotov\"}"
+      },
+      {
+       "function": "minecraft:set_name",
+       "target": "item_name",
+       "name": {
+        "text": "MOLOTOV",
+        "color": "gold",
+        "italic": false
        }
       }
      ]
