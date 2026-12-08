@@ -1,3 +1,5 @@
+# Pas en Paisible : sinon les roquettes/grenades de Guns++ (creepers) n'explosent pas
+difficulty normal
 scoreboard objectives add br_morts deathCount
 scoreboard objectives add br_etat dummy
 scoreboard objectives add br_vivants dummy
