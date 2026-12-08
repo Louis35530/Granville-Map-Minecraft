@@ -5,622 +5,431 @@
    "rolls": 1,
    "entries": [
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 12,
-     "functions": [
+     "type": "minecraft:group",
+     "weight": 14,
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"glock\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:crossbow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Pistolet",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:quick_charge": 3
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "GLOCK",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 12,
+          "max": 24
+         }
+        }
+       ]
       }
      ]
     },
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
+     "type": "minecraft:group",
      "weight": 10,
-     "functions": [
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"revolver\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:crossbow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Revolver",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:quick_charge": 2
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "REVOLVER",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 10,
+          "max": 20
+         }
+        }
+       ]
       }
      ]
     },
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
+     "type": "minecraft:group",
+     "weight": 9,
+     "children": [
+      {
+       "type": "minecraft:item",
+       "name": "minecraft:crossbow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Fusil à pompe",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:multishot": 1,
+          "minecraft:quick_charge": 2
+         }
+        }
+       ]
+      },
+      {
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 12,
+          "max": 24
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "minecraft:group",
      "weight": 8,
-     "functions": [
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"machine_pistol\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:crossbow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Fusil d'assaut",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:quick_charge": 3,
+          "minecraft:piercing": 2
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "MACHINE PISTOL",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 24,
+          "max": 48
+         }
+        }
+       ]
       }
      ]
     },
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 8,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"pump_shotgun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "PUMP SHOTGUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 8,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"sawed_off_shotgun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "SAWED OFF SHOTGUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
+     "type": "minecraft:group",
      "weight": 6,
-     "functions": [
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"44_magnum\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:crossbow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Mitraillette",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:quick_charge": 3,
+          "minecraft:multishot": 1
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": ".44 MAGNUM",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 32,
+          "max": 64
+         }
+        }
+       ]
       }
      ]
     },
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 6,
-     "functions": [
+     "type": "minecraft:group",
+     "weight": 7,
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"dualies\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:bow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Fusil de chasse",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:power": 3,
+          "minecraft:punch": 1
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "DUALIES",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 10,
+          "max": 20
+         }
+        }
+       ]
       }
      ]
     },
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 6,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"musket\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "MUSKET",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 6,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"hunting_rifle\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "HUNTING RIFLE",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 6,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"tommy_gun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "TOMMY GUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 5,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"ak_47\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "AK 47",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 5,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"ar_15\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "AR 15",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 5,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"m1_garand\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "M1 GARAND",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 5,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"p90\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "P90",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"tactical_ar\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "TACTICAL AR",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"steyr_aug\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "STEYR AUG",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"scoped_revolver\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "SCOPED REVOLVER",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"combat_shotgun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "COMBAT SHOTGUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"tactical_shotgun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "TACTICAL SHOTGUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"ranger_shotgun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "RANGER SHOTGUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
+     "type": "minecraft:group",
      "weight": 3,
-     "functions": [
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"deagle\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:bow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Sniper",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:power": 5,
+          "minecraft:punch": 2,
+          "minecraft:infinity": 1
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "DEAGLE",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:arrow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Balles",
+          "color": "gray",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 1,
+          "max": 1
+         }
+        }
+       ]
       }
      ]
     },
     {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"judge_revolver\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "JUDGE REVOLVER",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"longarm_enforcer\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "LONGARM ENFORCER",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"flare_gun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "FLARE GUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 2,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"light_machine_gun\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "LIGHT MACHINE GUN",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 2,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"auto_sniper\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "AUTO SNIPER",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 2,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"awp\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "AWP",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 2,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"sgg08\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "SGG08",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 2,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"ramp_up_rifle\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "RAMP UP RIFLE",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
+     "type": "minecraft:group",
      "weight": 1,
-     "functions": [
+     "children": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"grenade_launcher\"}"
+       "type": "minecraft:item",
+       "name": "minecraft:crossbow",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Lance-roquettes",
+          "color": "gold",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_enchantments",
+         "enchantments": {
+          "minecraft:quick_charge": 1
+         }
+        }
+       ]
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "GRENADE LAUNCHER",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 1,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"rocket_launcher\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "ROCKET LAUNCHER",
-        "color": "gold",
-        "italic": false
-       }
+       "type": "minecraft:item",
+       "name": "minecraft:firework_rocket",
+       "functions": [
+        {
+         "function": "minecraft:set_name",
+         "target": "item_name",
+         "name": {
+          "text": "Roquettes",
+          "color": "red",
+          "italic": false
+         }
+        },
+        {
+         "function": "minecraft:set_count",
+         "count": {
+          "type": "minecraft:uniform",
+          "min": 2,
+          "max": 4
+         }
+        },
+        {
+         "function": "minecraft:set_components",
+         "components": {
+          "minecraft:fireworks": {
+           "flight_duration": 1,
+           "explosions": [
+            {
+             "shape": "large_ball",
+             "colors": [
+              16711680,
+              16753920
+             ]
+            },
+            {
+             "shape": "burst",
+             "colors": [
+              16776960
+             ]
+            }
+           ]
+          }
+         }
+        }
+       ]
       }
      ]
     }
@@ -635,183 +444,27 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 14,
+     "name": "minecraft:arrow",
      "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"bullets\"}"
-      },
       {
        "function": "minecraft:set_name",
        "target": "item_name",
        "name": {
-        "text": "BULLETS",
-        "color": "gold",
+        "text": "Balles",
+        "color": "gray",
         "italic": false
        }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 10,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"light_round\"}"
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "LIGHT ROUND",
-        "color": "gold",
-        "italic": false
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 8,
+        "max": 16
        }
       }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 14,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"medium_round\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "MEDIUM ROUND",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 12,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"shells\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "SHELLS",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 6,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"heavy_rounds\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "HEAVY ROUNDS",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 4,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"50_cal_ammo\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "MUNITIONS .50",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 5,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"musket_ball\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "MUSKET BALL",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"flares\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "FLARES",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 1,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"rockets\"}"
-      },
-      {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "ROCKETS",
-        "color": "gold",
-        "italic": false
-       }
-      }
-     ]
+     ],
+     "weight": 1
     }
    ]
   },
@@ -820,87 +473,75 @@
    "entries": [
     {
      "type": "minecraft:item",
-     "name": "minecraft:paper",
+     "name": "minecraft:splash_potion",
      "weight": 4,
      "functions": [
       {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"frag_grenade\"}"
-      },
-      {
        "function": "minecraft:set_name",
        "target": "item_name",
        "name": {
-        "text": "FRAG GRENADE",
-        "color": "gold",
+        "text": "Grenade",
+        "color": "red",
         "italic": false
+       }
+      },
+      {
+       "function": "minecraft:set_potion",
+       "id": "minecraft:strong_harming"
+      },
+      {
+       "function": "minecraft:set_count",
+       "count": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
        }
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
+     "name": "minecraft:lingering_potion",
+     "weight": 2,
      "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"smoke_grenade\"}"
-      },
       {
        "function": "minecraft:set_name",
        "target": "item_name",
        "name": {
-        "text": "SMOKE GRENADE",
-        "color": "gold",
+        "text": "Gaz",
+        "color": "dark_green",
         "italic": false
        }
+      },
+      {
+       "function": "minecraft:set_potion",
+       "id": "minecraft:strong_poison"
       }
      ]
     },
     {
      "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
+     "name": "minecraft:splash_potion",
+     "weight": 2,
      "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"flashbang\"}"
-      },
       {
        "function": "minecraft:set_name",
        "target": "item_name",
        "name": {
-        "text": "FLASHBANG",
-        "color": "gold",
+        "text": "Fumigène",
+        "color": "gray",
         "italic": false
        }
-      }
-     ]
-    },
-    {
-     "type": "minecraft:item",
-     "name": "minecraft:paper",
-     "weight": 3,
-     "functions": [
-      {
-       "function": "minecraft:set_custom_data",
-       "tag": "{granville_arme:\"molotov\"}"
       },
       {
-       "function": "minecraft:set_name",
-       "target": "item_name",
-       "name": {
-        "text": "MOLOTOV",
-        "color": "gold",
-        "italic": false
-       }
+       "function": "minecraft:set_potion",
+       "id": "minecraft:invisibility"
       }
      ]
     },
     {
      "type": "minecraft:empty",
-     "weight": 30
+     "weight": 10
     }
    ]
   }
