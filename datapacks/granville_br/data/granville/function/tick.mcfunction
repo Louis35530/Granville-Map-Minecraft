@@ -1,3 +1,5 @@
+# Armes des coffres -> vraies armes Guns++ (toujours actif)
+execute as @a run function granville:arme/convertir
 # Seulement pendant une partie
 execute unless score #partie br_etat matches 1 run return 0
 # Un joueur mort devient spectateur

@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from armes_guns_pp import ARMES, GRENADES, MUNITIONS, munition_de  # noqa: E402
+from armes_guns_pp import ARMES, GRENADES, MUNITIONS, lire_give, munition_de  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8")
 RACINE = Path(__file__).resolve().parents[2]
@@ -24,8 +24,15 @@ def joli(n):
     return n.replace("_", " ").upper().replace("44 ", ".44 ").replace("50 CAL AMMO", "MUNITIONS .50")
 
 
+GIVE = None
+
+
 def ticket(n, poids):
-    return {"type": "minecraft:item", "name": "minecraft:paper", "weight": poids, "functions": [
+    """Objet avec le modèle 3D de l'arme (visible tel quel dans le coffre)."""
+    _, comps, _, _ = lire_give(GIVE / f"{n}.mcfunction")
+    modele = comps.get("minecraft:item_model")
+    fn = [{"function": "minecraft:set_components", "components": {"minecraft:item_model": modele}}] if modele else []
+    return {"type": "minecraft:item", "name": "minecraft:paper", "weight": poids, "functions": fn + [
         {"function": "minecraft:set_custom_data", "tag": '{granville_arme:"%s"}' % n},
         {"function": "minecraft:set_name", "target": "item_name",
          "name": {"text": joli(n), "color": "gold", "italic": False}}]}
@@ -34,6 +41,8 @@ def ticket(n, poids):
 def main():
     dp = Path(sys.argv[1])
     give = dp / "data/thepa/function/give"
+    global GIVE
+    GIVE = give
     types = {}
     for n in MUNITIONS:
         bt = re.search(r'"bullet_type":(\d+)', (give / f"{n}.mcfunction").read_text(encoding="utf-8"))
