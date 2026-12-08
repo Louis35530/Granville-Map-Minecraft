@@ -6,8 +6,14 @@ cd "$(dirname "$0")/../.."
 MONDE="02_ARNIS/GRANVILLE_BR2/Granville BR"
 DATE=$(date +%Y-%m-%d)
 
-echo "== 1. Portes : chaque maison accessible à pied (3 passes)"
-for i in 1 2 3; do python scripts/arnis/portes.py "$MONDE" | tail -1; done
+if [ "${SANS_PORTES:-0}" != "1" ]; then
+  echo "== 1. Portes : chaque maison accessible à pied (3 passes)"
+  for i in 1 2 3; do python scripts/arnis/portes.py "$MONDE" | tail -1; done
+fi
+
+echo "== 1b. Églises (toit surélevé, vitraux, clocher) et détails de rue"
+python scripts/arnis/eglises.py "$MONDE" 00_SOURCES/osm_zone_mer.json 01_QGIS/ZONE_MER.geojson
+python scripts/arnis/details.py "$MONDE" 00_SOURCES/osm_zone_mer.json 01_QGIS/ZONE_MER.geojson
 
 echo "== 2. Passants d'Arnis : plus invincibles"
 find "$MONDE/datapacks/arnis_extras" -name body.mcfunction -exec sed -i 's/Invulnerable:1b,//' {} +
