@@ -8,3 +8,6 @@ scoreboard objectives setdisplay below_name br_vie
 scoreboard objectives setdisplay list br_vie
 # Barre de vie des habitants et des passants, mise à jour 2 fois par seconde
 schedule function granville:vie/boucle 10t replace
+# Mouvements des habitants, toutes les secondes
+scoreboard objectives add br_hasard dummy
+schedule function granville:pnj/boucle 20t replace
