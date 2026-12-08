@@ -4,8 +4,8 @@ Usage : python scripts/arnis/pnj.py "<dossier du monde>" [--proba 0.15] [--grain
 
 À lancer APRÈS coffres.py : il lit coffres_granville.json et pose un villageois à côté
 d'une partie des coffres (donc à l'intérieur d'un bâtiment), au plus un par chunk, sur une
-case libre (sol solide, deux blocs d'air). Les villageois sont persistants (ils ne
-disparaissent pas) et ont des métiers variés. Écrit dans entities/r.*.mca : travailler
+case libre (sol solide, deux blocs d'air). Ce sont des mannequins humains
+(visages du jeu, vêtements teints variés), persistants et non invincibles. Écrit dans entities/r.*.mca : travailler
 sur une copie du monde.
 """
 import argparse
@@ -26,26 +26,44 @@ sys.path.insert(0, str(Path(__file__).parent))
 import coffres  # noqa: E402  (lecture des régions et des blocs)
 
 sys.stdout.reconfigure(encoding="utf-8")
-METIERS = (["none"] * 6 + ["fisherman"] * 4 + ["farmer"] * 2 +
-           ["librarian", "cleric", "butcher", "cartographer", "armorer", "weaponsmith",
-            "toolsmith", "shepherd", "leatherworker", "mason", "fletcher"])
-VERSION_DONNEES = 3955  # format écrit par Arnis ; le jeu met à jour tout seul
+SKINS = ["alex", "ari", "efe", "kai", "makena", "noor", "steve", "sunny", "zuri"]
+# Couleurs de vêtements (cuir teint) : tenues variées, pas banales
+COULEURS = [0x1D3557, 0x457B9D, 0xA8DADC, 0xE63946, 0xF1FAEE, 0x2A9D8F, 0xE9C46A,
+            0xF4A261, 0x264653, 0x6D597A, 0xB56576, 0x355070, 0x8D99AE, 0x2B2D42,
+            0xD62828, 0x003049, 0xFCBF49, 0x606C38, 0x283618, 0xBC6C25, 0x111111,
+            0xEEEEEE, 0x7F5539, 0x9C6644, 0x5E548E, 0x9F86C0, 0x0081A7, 0xF07167]
+VERSION_DONNEES = 5023  # Minecraft 26.3 (les mannequins existent depuis 1.21.9)
+
+
+def vetement(item, rng):
+    return Compound({"id": String("minecraft:" + item), "count": Int(1),
+                     "components": Compound({"minecraft:dyed_color": Int(rng.choice(COULEURS))})})
 
 
 def villageois(x, y, z, rng):
-    u = uuid.UUID(int=rng.getrandbits(128))
-    v = u.int
-    ints = [((v >> s) & 0xFFFFFFFF) for s in (96, 64, 32, 0)]
+    """Un habitant : mannequin humain (vrai visage du jeu) habillé de couleurs variées."""
+    u = uuid.UUID(int=rng.getrandbits(128)).int
+    ints = [((u >> s) & 0xFFFFFFFF) for s in (96, 64, 32, 0)]
     ints = [i - (1 << 32) if i >= (1 << 31) else i for i in ints]
+    modele = rng.choice(["wide", "slim"])
+    equip = {"chest": vetement("leather_chestplate", rng),
+             "legs": vetement("leather_leggings", rng),
+             "feet": vetement("leather_boots", rng)}
+    if rng.random() < 0.3:
+        equip["head"] = vetement("leather_helmet", rng)
     return Compound({
-        "id": String("minecraft:villager"),
+        "id": String("minecraft:mannequin"),
         "UUID": IntArray(ints),
         "Pos": List[Double]([Double(x + 0.5), Double(y), Double(z + 0.5)]),
         "Motion": List[Double]([Double(0), Double(0), Double(0)]),
         "Rotation": List[Float]([Float(rng.uniform(0, 360)), Float(0)]),
+        "Tags": List[String]([String("granville.pnj")]),
         "PersistenceRequired": Byte(1),
-        "VillagerData": Compound({"level": Int(1), "type": String("minecraft:plains"),
-                                  "profession": String("minecraft:" + rng.choice(METIERS))}),
+        "hide_description": Byte(1),
+        "CustomNameVisible": Byte(1),
+        "profile": Compound({"texture": String(f"minecraft:entity/player/{modele}/{rng.choice(SKINS)}"),
+                             "model": String(modele)}),
+        "equipment": Compound(equip),
     })
 
 
@@ -112,7 +130,7 @@ def main():
             total += 1
         if ents:
             coffres.ecrire_region(f_ent, ents)
-    print(f"{total} villageois posés dans {len(par_region)} régions")
+    print(f"{total} habitants posés dans {len(par_region)} régions")
 
 
 if __name__ == "__main__":

@@ -29,14 +29,14 @@ Appuie sur **F3** : la ligne « XYZ » donne ta position. Pour te téléporter a
 
 | Lieu | X | Z |
 |---|---|---|
-| Église Notre-Dame (Haute-Ville) | 683 | 2822 |
-| Rue du Port (port de Granville) | 896 | 2814 |
-| Phare de la Pointe du Roc | 97 | 3069 |
-| Casino / plage du Plat Gousset | 1132 | 2540 |
-| Mairie de Donville-les-Bains | 2476 | 1701 |
-| Plage d'Hacqueville | 2225 | 3652 |
-| Mairie d'Yquelon | 4065 | 1809 |
-| Église de Saint-Pair-sur-Mer | 3183 | 5148 |
+| Église Notre-Dame (Haute-Ville) | 2513 | 3267 |
+| Rue du Port (port de Granville) | 2727 | 3259 |
+| Phare de la Pointe du Roc | 1927 | 3513 |
+| Casino / plage du Plat Gousset | 2962 | 2985 |
+| Mairie de Donville-les-Bains | 4306 | 2146 |
+| Plage d'Hacqueville | 4055 | 4097 |
+| Mairie d'Yquelon | 5895 | 2254 |
+| Église de Saint-Pair-sur-Mer | 5013 | 5593 |
 
 Le nord est vers les Z négatifs (le haut de la carte), l'est vers les X positifs.
 Coordonnées approximatives : à 20-30 blocs près.
@@ -85,8 +85,11 @@ propose la suite. **`//undo` répare presque toutes les erreurs** : n'aie pas pe
 
 ## 7. Battle royale
 
-La map contient environ 14 000 coffres à butin dans les maisons (armes, armures,
-nourriture, potions). Ils se remplissent quand on les ouvre.
+La map contient environ 14 000 coffres à butin dans les maisons : armes de base, armes à feu
+(Guns++ : pistolets, fusils, fusils à pompe, snipers, munitions, grenades), armures,
+nourriture, potions. Ils se remplissent quand on les ouvre. Environ 1 400 habitants vivent dans
+les maisons et des passants marchent dans les rues ; ils ne sont pas invincibles. Les cœurs
+au-dessus des joueurs et des habitants montrent leur vie.
 
 **Avant chaque partie** : sur aternos.org → **Sauvegardes** → **Créer une sauvegarde**.
 Après la partie, restaure-la : les coffres redeviennent pleins.
