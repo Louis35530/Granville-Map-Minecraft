@@ -163,13 +163,45 @@ def entree(dossier_give, nom, poids, nombre=None):
     return {"type": "minecraft:item", "name": item, "weight": poids, "functions": fonctions}
 
 
+def munition_de(dp, give, nom, types):
+    """Nom de la munition qui recharge l'arme `nom` (via reload/bullets/bullet_<id>)."""
+    _, _, custom, _ = lire_give(give / f"{nom}.mcfunction")
+    gid = re.search(r'"id"\s*:\s*(\d+)', custom or "")
+    if not gid:
+        return None
+    sel = (dp / "data/thepa/function/reload/bullets/select.mcfunction").read_text(encoding="utf-8")
+    m = re.search(rf"gz_id matches {gid.group(1)} run function thepa:reload/bullets/(\w+)", sel)
+    f = dp / f"data/thepa/function/reload/bullets/{m.group(1) if m else 'bullet_' + gid.group(1)}.mcfunction"
+    if not f.exists():
+        return None
+    bt = re.search(r"bullet_type:(\d+)", f.read_text(encoding="utf-8"))
+    return types.get(int(bt.group(1))) if bt else None
+
+
 def main():
     dp = Path(sys.argv[1])
     give = dp / "data/thepa/function/give"
+    types = {}
+    for n in MUNITIONS:
+        bt = re.search(r'"bullet_type":(\d+)', (give / f"{n}.mcfunction").read_text(encoding="utf-8"))
+        types[int(bt.group(1))] = n
+    armes = []
+    for n, w in ARMES.items():
+        mu = munition_de(dp, give, n, types)
+        e = entree(give, n, w)
+        if mu:
+            _, a, b = MUNITIONS[mu]
+            del e["weight"]
+            m = entree(give, mu, 1, (a * 2, b * 2))
+            del m["weight"]
+            e = {"type": "minecraft:group", "weight": w, "children": [e, m]}
+            print(f"  {n} -> {mu}")
+        else:
+            print(f"  {n} -> munition introuvable")
+        armes.append(e)
     table = {"type": "minecraft:chest", "pools": [
-        {"rolls": 1, "entries": [entree(give, n, w) for n, w in ARMES.items()]
-         + [{"type": "minecraft:empty", "weight": 40}]},
-        {"rolls": {"type": "minecraft:uniform", "min": 0, "max": 2},
+        {"rolls": 1, "entries": armes},
+        {"rolls": {"type": "minecraft:uniform", "min": 0, "max": 1},
          "entries": [entree(give, n, w, (a, b)) for n, (w, a, b) in MUNITIONS.items()]},
         {"rolls": 1, "entries": [entree(give, n, w) for n, w in GRENADES.items()]
          + [{"type": "minecraft:empty", "weight": 30}]},

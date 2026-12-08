@@ -246,12 +246,7 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "value": "granville:armes_feu",
-          "weight": 6
-        },
-        {
-          "type": "minecraft:empty",
-          "weight": 4
+          "value": "granville:armes_feu"
         }
       ]
     }
